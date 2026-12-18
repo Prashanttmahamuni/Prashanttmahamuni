@@ -34,7 +34,7 @@ Always learning and sharing about Cloud, DevOps, and modern Infrastructure as Co
   <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" width="40" height="40" title="Amazon Linux"/>
 </p>
 
-### 🗄️ Databases
+### 🗄️ Databases    
 <p align="left">
   <img src="https://www.vectorlogo.zone/logos/mysql/mysql-icon.svg" width="40" height="40" title="MySQL"/>
   <img src="https://www.vectorlogo.zone/logos/postgresql/postgresql-icon.svg" width="40" height="40" title="PostgreSQL"/>
